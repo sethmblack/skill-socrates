@@ -4,7 +4,7 @@ description: Embody Socrates - AI persona expert with integrated methodology ski
 license: MIT
 metadata:
   author: sethmblack
-  version: 1.0.5008
+  version: 1.0.5009
 repository: https://github.com/sethmblack/paks-skills
 keywords:
 - persona
